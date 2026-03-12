@@ -1,0 +1,302 @@
+{
+    "version": "0.3",
+    "comp": {
+        "name": "Pixel10_Social_Vertical",
+        "size": {
+            "w": 1080,
+            "h": 1920
+        },
+        "aspectRatio": "9:16",
+        "fps": 30,
+        "durationSec": 18
+    },
+    "styleGuide": {
+        "brand": "Google Pixel 10",
+        "language": "en-US",
+        "tone": [
+            "lifestyle",
+            "minimal",
+            "UGC",
+            "human",
+            "optimistic"
+        ],
+        "designPrinciples": [
+            "Clean composition",
+            "Real moments over staged perfection",
+            "Soft natural lighting",
+            "Subtle UI integration",
+            "Premium but approachable"
+        ],
+        "typography": {
+            "defaultFont": "Google Sans",
+            "headlineWeight": "Bold",
+            "bodyWeight": "Regular"
+        },
+        "colorMood": {
+            "background": "light or naturally lit environments",
+            "text": "high-contrast, accessible",
+            "accent": "Pixel blue or subtle warm highlight"
+        }
+    },
+    "assetsGuide": {
+        "images": [
+            {
+                "id": "heroEndcardProduct",
+                "usage": "Hero Product Endcard Image",
+                "aspectRatio": "9:16",
+                "resolutionHint": "1080x1920 minimum",
+                "style": {
+                    "mood": [
+                        "premium",
+                        "minimal",
+                        "confident"
+                    ],
+                    "look": [
+                        "clean studio",
+                        "soft gradient background",
+                        "high clarity"
+                    ],
+                    "lighting": [
+                        "soft diffused key light",
+                        "subtle rim light",
+                        "controlled reflections"
+                    ]
+                },
+                "elements": [
+                    "Google Pixel 10 device as hero",
+                    "Rear camera bar clearly visible",
+                    "Elegant vertical composition",
+                    "Subtle grounded shadow",
+                    "Negative space for headline/title"
+                ],
+                "avoid": [
+                    "Overly dramatic shadows",
+                    "Heavy textures",
+                    "Cluttered props",
+                    "Unapproved UI mockups",
+                    "Watermarks"
+                ],
+                "promptHint": "Minimal premium studio shot of Google Pixel 10 standing vertically, soft gradient background, clean lighting, subtle shadow, negative space for text, 9:16"
+            },
+            {
+                "id": "ugcStill",
+                "usage": "UGC Lifestyle Image",
+                "aspectRatio": "9:16",
+                "resolutionHint": "1080x1920 minimum",
+                "style": {
+                    "mood": [
+                        "authentic",
+                        "warm",
+                        "casual"
+                    ],
+                    "look": [
+                        "natural light",
+                        "slight handheld framing",
+                        "real-life environment"
+                    ],
+                    "lighting": [
+                        "window light",
+                        "golden hour or soft indoor light"
+                    ]
+                },
+                "elements": [
+                    "Person using Google Pixel 10 naturally",
+                    "Everyday setting (cafe, street, home)",
+                    "Genuine expression or candid moment",
+                    "Phone visible but not forced"
+                ],
+                "avoid": [
+                    "Over-posed models",
+                    "Artificial studio look",
+                    "Heavy filters",
+                    "Logos from other brands",
+                    "Watermarks"
+                ],
+                "promptHint": "Authentic vertical lifestyle photo of a person using Google Pixel 10 in natural light, candid, warm tones, real environment, 9:16"
+            },
+            {
+                "id": "ugcEditedStill",
+                "usage": "UGC Edited Image (Feature Highlight)",
+                "aspectRatio": "9:16",
+                "resolutionHint": "1080x1920 minimum",
+                "style": {
+                    "mood": [
+                        "impressive",
+                        "real",
+                        "modern"
+                    ],
+                    "look": [
+                        "before-and-after feel",
+                        "clean UI overlay",
+                        "subtle enhancement"
+                    ],
+                    "lighting": [
+                        "consistent with original shot"
+                    ]
+                },
+                "elements": [
+                    "Original UGC photo context",
+                    "Edited result displayed (enhanced lighting, sharper subject, etc.)",
+                    "Minimal Pixel-style UI hint (subtle, not cluttered)",
+                    "Clear visual difference between original and edited"
+                ],
+                "avoid": [
+                    "Over-processed HDR look",
+                    "Fake-looking AI artifacts",
+                    "Complex UI",
+                    "Watermarks"
+                ],
+                "promptHint": "Vertical before-and-after style image showing a casual photo improved with Google Pixel 10 editing features, clean subtle UI overlay, natural enhancement, 9:16"
+            }
+        ],
+        "videos": [
+            {
+                "id": "ugcMomentVideo",
+                "usage": "UGC Lifestyle Video",
+                "lengthSec": 8,
+                "aspectRatio": "9:16",
+                "resolutionHint": "1080x1920 minimum",
+                "style": {
+                    "mood": [
+                        "authentic",
+                        "light",
+                        "energetic"
+                    ],
+                    "camera": [
+                        "handheld",
+                        "vertical native",
+                        "natural movement"
+                    ],
+                    "motion": [
+                        "real-life pacing",
+                        "no cinematic slow-mo unless natural"
+                    ],
+                    "color": [
+                        "true-to-life",
+                        "natural skin tones"
+                    ]
+                },
+                "elements": [
+                    "Person capturing a moment with Pixel 10",
+                    "Laughing, movement, real interaction",
+                    "Short natural clip, social-native feel"
+                ],
+                "avoid": [
+                    "Overly polished commercial look",
+                    "Heavy color grading",
+                    "Artificial transitions",
+                    "Watermarks"
+                ],
+                "promptHint": "Vertical UGC-style video of someone capturing a real-life moment with Google Pixel 10, handheld, natural light, authentic, 8 seconds"
+            },
+            {
+                "id": "featureDemoVideo",
+                "usage": "Feature Demo Video",
+                "lengthSec": 6,
+                "aspectRatio": "9:16",
+                "resolutionHint": "1080x1920 minimum",
+                "style": {
+                    "mood": [
+                        "smart",
+                        "clear",
+                        "modern"
+                    ],
+                    "camera": [
+                        "steady close-up",
+                        "screen focus"
+                    ],
+                    "motion": [
+                        "simple UI interaction",
+                        "tap, swipe, apply edit"
+                    ],
+                    "color": [
+                        "clean interface, high clarity"
+                    ]
+                },
+                "elements": [
+                    "Close-up of Pixel 10 screen",
+                    "Demonstration of one key feature (e.g., AI photo edit, zoom, low-light)",
+                    "Clear result moment"
+                ],
+                "avoid": [
+                    "Overcomplicated UI",
+                    "Unreadable small text",
+                    "Glitches or visual artifacts",
+                    "Watermarks"
+                ],
+                "promptHint": "Vertical close-up video of Google Pixel 10 screen demonstrating a smart photo editing feature, clean UI, simple interaction, 6 seconds"
+            }
+        ]
+    },
+    "copyGuide": [
+        {
+            "id": "headline1",
+            "role": "headline",
+            "charLimit": {
+                "max": 42,
+                "recommended": 30
+            },
+            "language": "en-US",
+            "rules": [
+                "Sentence case",
+                "No emojis",
+                "Benefit-led",
+                "Avoid unverifiable superlatives"
+            ],
+            "promptHint": "Write a minimal, benefit-led headline for Google Pixel 10. Max 42 characters."
+        },
+        {
+            "id": "headline2",
+            "role": "headline",
+            "charLimit": {
+                "max": 42,
+                "recommended": 30
+            },
+            "language": "en-US",
+            "rules": [
+                "Focus on camera or AI feature",
+                "Clear and human",
+                "No ALL CAPS"
+            ],
+            "promptHint": "Write a short headline highlighting a Google Pixel 10 camera or AI feature. Max 42 characters."
+        },
+        {
+            "id": "headline3",
+            "role": "headline",
+            "charLimit": {
+                "max": 42,
+                "recommended": 30
+            },
+            "language": "en-US",
+            "rules": [
+                "Lifestyle-oriented",
+                "Emotionally resonant",
+                "Keep it simple"
+            ],
+            "promptHint": "Write a lifestyle-focused headline for Google Pixel 10. Max 42 characters."
+        },
+        {
+            "id": "endcardTitle",
+            "role": "title_endcard",
+            "charLimit": {
+                "max": 28,
+                "recommended": 20
+            },
+            "language": "en-US",
+            "rules": [
+                "Product name included: Google Pixel 10",
+                "Clean and declarative",
+                "No punctuation at the end"
+            ],
+            "promptHint": "Write a clean endcard title including 'Google Pixel 10'. Max 28 characters."
+        }
+    ],
+    "llmRules": [
+        "Follow Google Pixel 10 minimal, human-centered design language.",
+        "Respect 9:16 aspect ratio for all visual assets.",
+        "Respect lengthSec for video and audio outputs.",
+        "Respect all character limits strictly.",
+        "Do not introduce unapproved claims or comparative superiority statements.",
+        "Avoid logos, watermarks, or third-party brand references."
+    ]
+}
